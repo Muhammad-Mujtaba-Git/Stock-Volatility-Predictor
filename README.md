@@ -1,5 +1,15 @@
 📈 Stock Volatility Predictor (Full-Stack)
 
+<div align="center">
+  
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+
+</div>
+
 A robust, full-stack microservices application for forecasting stock market volatility. This project features a high-performance **FastAPI** backend that runs econometric models (GARCH) and a sleek, terminal-style **Streamlit** frontend for interactive data visualization.
 
 While optimized with pre-trained parameters for specific Pakistan Stock Exchange (PSX) assets, the system dynamically fetches and models data for *any* valid Yahoo Finance ticker globally.
@@ -33,8 +43,8 @@ This project uses a microservices architecture. You will need to run the backend
 Ensure you have **Python 3.11+** installed.
 
 ### 1. Clone the Repository
-git clone [https://github.com/Muhammad-Mujtaba-Git/YOUR_REPO_NAME.git](https://github.com/Muhammad-Mujtaba-Git/YOUR_REPO_NAME.git)
-cd YOUR_REPO_NAME
+git clone https://github.com/Muhammad-Mujtaba-Git/Stock-Volatility-Predictor.git
+cd Stock-Volatility-Predictor
 2. Start the FastAPI Backend
 Open a terminal and navigate to your backend folder (if separated), or run from the root:
 
@@ -106,4 +116,3 @@ Data & ML Engine: Pandas, yfinance, arch (GARCH modeling)
 Data Validation: Pydantic
 
 Deployment: Docker, Hugging Face Spaces
-
